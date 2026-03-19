@@ -9,4 +9,6 @@ At run energy levels between the two thresholds, the character will run if the f
 
 ```Weight <= 64 * ( Run Energy - Bottom Threshold ) / ( Top Threshold - Bottom Threshold )```
 
-Only works if run is toggled on.
+Only works if run is toggled off.
+
+This plugin can block typing. Toggle run on to type again.
